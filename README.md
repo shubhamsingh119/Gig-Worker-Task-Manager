@@ -2,7 +2,7 @@
 
 A modern, responsive React Native task management mobile application designed for gig workers and freelancers to organize their shifts, client deliverables, daily tasks, and deadlines.
 
-Built for the **WhatBytes Internship Assignment** adhering to Material Design principles, clean architecture, Firebase Authentication, and Cloud Firestore persistence.
+A modern task management application adhering to Material Design principles, clean architecture, Firebase Authentication, and Cloud Firestore persistence.
 
 ---
 
@@ -50,7 +50,7 @@ Built for the **WhatBytes Internship Assignment** adhering to Material Design pr
 ## 🏗️ Project Architecture
 
 ```
-WhatBytes Assignment/
+Gig Worker Task Manager/
 ├── App.tsx                     # Root App entry with SafeArea, Theme & Context Providers
 ├── app.json                    # Expo project configuration
 ├── package.json                # Project dependencies and npm scripts
